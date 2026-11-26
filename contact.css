@@ -1,0 +1,22 @@
+header .contact-link{display:flex;align-items:center;justify-content:center;gap:.45em;white-space:nowrap;border:2px solid #211e19;color:#211e19;margin:8px 2vw 8px 0;padding:0 1em;font:bold 15px/1.4 system-ui;text-decoration:none}
+header .contact-link:hover,header .contact-link[aria-current]{background:#ffda69}
+header .pdf{margin-right:8px}
+header .download+.contact-link{margin:0;padding:.2em .8em}
+.contact-sheet{width:min(1450px,100%);min-height:calc(100svh - 56px);margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,1.3fr) minmax(0,1fr);align-content:center;align-items:center;gap:5%;padding:4rem 5% 6rem;box-sizing:border-box}
+.address-block{text-align:center}
+.greeting,.snapshot figcaption{font:24px/1.3 LemiZhixia,cursive}
+.greeting{text-decoration:underline double;text-underline-offset:6px}
+.address-block h1{position:relative;width:fit-content;margin:22px auto 28px;padding:8px 30px 12px;border:2px solid;transform:rotate(-2deg);font:bold clamp(48px,5vw,80px)/1.25 system-ui}
+.address-block h1:before,.address-block h1:after,.address-block i:before,.address-block i:after{content:"";position:absolute;width:10px;height:10px;background:#3155ce}
+.address-block h1:before,.address-block i:before{left:-6px}.address-block h1:after,.address-block i:after{right:-6px}.address-block h1:before,.address-block h1:after{top:-6px}.address-block i:before,.address-block i:after{bottom:-6px}
+.address-block address{background:#ffe6a0;text-align:left;padding:12px clamp(18px,2.5vw,42px);box-shadow:2px 7px 16px #3126001c;font-style:normal}
+.address-block address a{display:block;padding:16px 0;color:#211e19;text-decoration:none}
+.address-block address a+a{border-top:1px solid #ab934f}
+.address-block address small{display:block;font:18px LemiZhixia,cursive;margin-bottom:4px}
+.address-block strong{font:700 clamp(17px,1.65vw,26px)/1.4 monospace}.address-block a:hover strong{text-decoration:underline}
+.snapshot{position:relative;margin:0;background:white;box-shadow:0 6px 20px #19191929;padding:9px;text-align:center;transform:rotate(-7deg)}
+.snapshot.right{transform:rotate(7deg) translateY(1.5rem)}
+.snapshot:before,.snapshot:after{content:"";position:absolute;z-index:1;top:0;width:48px;height:17px;background:#b9c6e5bf;transform:rotate(-37deg);left:-12px}.snapshot:after{background:#f4df9abf;right:-12px;left:auto;transform:rotate(39deg)}
+.snapshot img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}.snapshot figcaption{font-size:20px;padding-top:6px}
+@media(max-width:760px){.contact-sheet{grid-template-columns:1fr 1fr;gap:30px;padding:44px 8%}.address-block{grid-row:1;grid-column:1/-1;max-width:410px;width:100%;justify-self:center}.snapshot{max-width:185px;justify-self:center}.snapshot.right{transform:rotate(6deg)}}
+@media(max-width:600px){header .logo{padding:0 7px}header nav a{padding:0 5px;font-size:13px}header .pdf{padding:0 4px;margin-right:4px;font-size:12px}header .contact-link{padding:0 5px;font-size:13px;margin-right:4px;gap:2px}header:has(.download){gap:6px;padding-inline:6px}header .download{padding-inline:4px}}
