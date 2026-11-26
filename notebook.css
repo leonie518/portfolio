@@ -8,3 +8,5 @@
 .mount.scene-cover img{max-height:54svh;object-fit:contain}@media(max-width:760px){.mount.scene-cover img{max-height:32svh}}
 
 .hero .summary{font-size:clamp(17px,3.15vw,45px);max-width:96%;margin-inline:auto;text-wrap:balance}
+
+.about .p1 img{object-position:50% 70%}
