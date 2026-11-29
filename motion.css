@@ -1,18 +1,24 @@
 .greeting{position:absolute;top:50%;left:50%;translate:-50% -50%;z-index:6;pointer-events:none;background:#ffcf43;border:2px solid #211e19;padding:5px 18px;font:bold clamp(20px,3vw,38px)/1.4 "Microsoft YaHei",sans-serif;box-shadow:3px 4px 0 #211e19;white-space:nowrap}
 .signoff{text-align:center;overflow:hidden;padding:5vh 0 8vh}.ribbon{padding:12px 0;overflow:hidden;border-block:1px solid #bbb7ac}.ribbon-strip{display:flex;justify-content:center;gap:12px;width:max-content;min-width:100%;margin:auto}.ribbon-strip span{display:block;padding:5px 18px;background:#c4b6ed;font:700 14px/1.6 monospace}.ribbon-strip span:nth-child(2n){background:#94d6b9}.ribbon-strip span:nth-child(3n){background:#ffc3d7}.smile{position:relative;width:72px;aspect-ratio:1;margin:50px auto 25px;border:2px solid #191715;border-radius:50%;background:#ffcf43}.smile:before,.smile:after{content:"";position:absolute;top:26%;left:30%;width:7%;height:17%;background:#191715;border-radius:50%}.smile:after{left:62%}.smile i{position:absolute;top:44%;left:24%;width:52%;height:31%;border:3px solid #191715;border-top:0;border-radius:0 0 60% 60%}.download-card{display:flex;flex-direction:column;align-items:center;gap:8px;width:min(680px,86%);margin:0 auto 12px;padding:clamp(22px,4vw,50px) 14px;background:#ffce45;border:2px solid #211e19;box-shadow:6px 7px 0 #211e19;transform:rotate(-1deg)}.download-card small,.download-card span{font:700 14px/1.5 monospace}.download-card strong{font-size:clamp(34px,5vw,70px);line-height:1.15}.download-card:hover,.download-card:focus-visible{background:#ffdc76}
 
-@media (prefers-reduced-motion: no-preference) {
-  .hero .summary svg {
-    transform-origin: center;
-    animation: summary-sticker-turn 5s linear infinite;
-  }
-  .hero .summary .floret {
-    animation-duration: 8s;
-    animation-direction: reverse;
+.hero .summary svg {
+  transform-origin: center;
+  animation: orbit-sticker 2.8s linear infinite;
+}
+.hero .summary .floret {
+  animation: flower-sticker 3.6s linear infinite;
+}
+@keyframes orbit-sticker {
+  from {transform: rotate(0turn)}
+  to {transform: rotate(1turn)}
+}
+@keyframes flower-sticker {
+  0% {transform: translateY(0) rotate(0turn)}
+  50% {transform: translateY(-.10em) rotate(-.5turn)}
+  100% {transform: translateY(0) rotate(-1turn)}
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero .summary svg, .hero .summary .floret {
+    animation: orbit-sticker 12s linear infinite;
   }
 }
-@keyframes summary-sticker-turn {
-  from { transform: rotate(0turn); }
-  to { transform: rotate(1turn); }
-}
-
