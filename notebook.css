@@ -10,3 +10,5 @@
 .hero .summary{font-size:clamp(17px,3.15vw,45px);max-width:96%;margin-inline:auto;text-wrap:balance}
 
 .about .p1 img{object-position:50% 70%}
+
+.game-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}.game-actions a{display:inline-block}
